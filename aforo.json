@@ -14497,5 +14497,27 @@
     ],
     "fuente": "DeporSite obtenerOcupacion",
     "url": "https://esportsgava.deporsite.net/ocupacion-aforo"
+  },
+  {
+    "timestampUtc": "2026-12-15T09:00:45.015Z",
+    "fechaLocal": "2026-12-15",
+    "horaLocal": "10:00:45",
+    "diaSemana": "martes",
+    "zonaHoraria": "Europe/Madrid",
+    "recinto": "La Bobila",
+    "idRecinto": 3,
+    "ocupacion": 35,
+    "aforoApi": 100,
+    "porcentajeSobreAforoApi": 35,
+    "porcentajeWeb": 35,
+    "aforoEfectivoEstimado": 100,
+    "entradas": 69,
+    "salidas": 34,
+    "textoPantallaBobila": "35%\nLa Bobila",
+    "porcentajesPantalla": [
+      "35%"
+    ],
+    "fuente": "DeporSite obtenerOcupacion",
+    "url": "https://esportsgava.deporsite.net/ocupacion-aforo"
   }
 ]
