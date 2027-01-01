@@ -16763,5 +16763,27 @@
     ],
     "fuente": "DeporSite obtenerOcupacion",
     "url": "https://esportsgava.deporsite.net/ocupacion-aforo"
+  },
+  {
+    "timestampUtc": "2027-01-01T09:30:42.229Z",
+    "fechaLocal": "2027-01-01",
+    "horaLocal": "10:30:42",
+    "diaSemana": "viernes",
+    "zonaHoraria": "Europe/Madrid",
+    "recinto": "La Bobila",
+    "idRecinto": 3,
+    "ocupacion": 0,
+    "aforoApi": 100,
+    "porcentajeSobreAforoApi": 0,
+    "porcentajeWeb": 0,
+    "aforoEfectivoEstimado": null,
+    "entradas": 0,
+    "salidas": 0,
+    "textoPantallaBobila": "0%\nLa Bobila",
+    "porcentajesPantalla": [
+      "0%"
+    ],
+    "fuente": "DeporSite obtenerOcupacion",
+    "url": "https://esportsgava.deporsite.net/ocupacion-aforo"
   }
 ]
